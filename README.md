@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Syahid Abdulloh</h1>
 <h3 align="center">A passionate frontend developer from Indonesia</h3>
 
-- 🔭 I’m currently working on **Building my frist personal portfolio**
+- 🔭 I’m currently working on **Building my first personal portfolio**
 
 - 🌱 I’m currently learning **CSS, HTML, JavaScript**
 
@@ -15,7 +15,7 @@
 
 - 📫 How to reach me **syahidama773@gmail.com**
 
-- ⚡ Fun fact **I**
+- ⚡ Fun fact **I Love Coffe and Cigarettes**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
